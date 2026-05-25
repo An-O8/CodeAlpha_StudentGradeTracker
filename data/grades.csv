@@ -1,0 +1,51 @@
+studentId,subject,score,examType,date
+STU-2026-001,Mathematics,87.0,Midterm,2026-05-25
+STU-2026-001,Mathematics,92.0,Final Exam,2026-05-25
+STU-2026-001,Physics,83.0,Midterm,2026-05-25
+STU-2026-001,Physics,88.0,Final Exam,2026-05-25
+STU-2026-001,Programming,90.0,Midterm,2026-05-25
+STU-2026-001,Programming,95.0,Final Exam,2026-05-25
+STU-2026-001,English,80.0,Midterm,2026-05-25
+STU-2026-001,English,85.0,Final Exam,2026-05-25
+STU-2026-001,Data Structures,86.0,Midterm,2026-05-25
+STU-2026-001,Data Structures,91.0,Final Exam,2026-05-25
+STU-2026-002,Mathematics,73.0,Midterm,2026-05-25
+STU-2026-002,Mathematics,78.0,Final Exam,2026-05-25
+STU-2026-002,Physics,77.0,Midterm,2026-05-25
+STU-2026-002,Physics,82.0,Final Exam,2026-05-25
+STU-2026-002,Programming,65.0,Midterm,2026-05-25
+STU-2026-002,Programming,70.0,Final Exam,2026-05-25
+STU-2026-002,English,83.0,Midterm,2026-05-25
+STU-2026-002,English,88.0,Final Exam,2026-05-25
+STU-2026-002,Data Structures,70.0,Midterm,2026-05-25
+STU-2026-002,Data Structures,75.0,Final Exam,2026-05-25
+STU-2026-003,Mathematics,91.0,Midterm,2026-05-25
+STU-2026-003,Mathematics,96.0,Final Exam,2026-05-25
+STU-2026-003,Physics,74.0,Midterm,2026-05-25
+STU-2026-003,Physics,79.0,Final Exam,2026-05-25
+STU-2026-003,Programming,88.0,Midterm,2026-05-25
+STU-2026-003,Programming,93.0,Final Exam,2026-05-25
+STU-2026-003,English,86.0,Midterm,2026-05-25
+STU-2026-003,English,91.0,Final Exam,2026-05-25
+STU-2026-003,Data Structures,93.0,Midterm,2026-05-25
+STU-2026-003,Data Structures,98.0,Final Exam,2026-05-25
+STU-2026-004,Mathematics,60.0,Midterm,2026-05-25
+STU-2026-004,Mathematics,65.0,Final Exam,2026-05-25
+STU-2026-004,Physics,65.0,Midterm,2026-05-25
+STU-2026-004,Physics,70.0,Final Exam,2026-05-25
+STU-2026-004,Programming,75.0,Midterm,2026-05-25
+STU-2026-004,Programming,80.0,Final Exam,2026-05-25
+STU-2026-004,English,67.0,Midterm,2026-05-25
+STU-2026-004,English,72.0,Final Exam,2026-05-25
+STU-2026-004,Data Structures,63.0,Midterm,2026-05-25
+STU-2026-004,Data Structures,68.0,Final Exam,2026-05-25
+STU-2026-005,Mathematics,83.0,Midterm,2026-05-25
+STU-2026-005,Mathematics,88.0,Final Exam,2026-05-25
+STU-2026-005,Physics,80.0,Midterm,2026-05-25
+STU-2026-005,Physics,85.0,Final Exam,2026-05-25
+STU-2026-005,Programming,85.0,Midterm,2026-05-25
+STU-2026-005,Programming,90.0,Final Exam,2026-05-25
+STU-2026-005,English,89.0,Midterm,2026-05-25
+STU-2026-005,English,94.0,Final Exam,2026-05-25
+STU-2026-005,Data Structures,82.0,Midterm,2026-05-25
+STU-2026-005,Data Structures,87.0,Final Exam,2026-05-25
